@@ -1,11 +1,9 @@
 <?php
 
 if($_SERVER[ 'REQUEST_METHOD'] == "POST"){
-    $ism = $_POST[ 'ism'];
     $familiya = $_POST[ 'familiya'];
 }
 ?>
-
 <!DOCTYPE html>
 <html lang="en">
 <head>

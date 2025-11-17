@@ -44,3 +44,21 @@ print_r(value: $son);
 
 //5
 php -S localhost:8000
+
+//6
+date_default_timezone_set("Asia/Toshkent");
+echo "Hozirgi sana:". date("Y-m-d")."<br>"; 
+echo "Hozirgi sana:". date("Y m d")."<br>"; 
+echo "Hozirgi sana:". date("Y.m.d")."<br>"; 
+echo "Hozirgi sana:". date("d-m-Y")."<br>"; 
+echo "Hozirgi sana:". date("d-m-y")."<br>";
+echo "Hozirgi sana:". date("D-m-y")."<br>";
+echo "Hozirgi sana:". date("D-M-Y")."<br>";
+echo "Hozirgi vaqt:". date("H:i:s")."<br>";
+echo "Hozirgi vaqt:". date("H:i:s")."<br>";
+echo "Hozirgi vaqt:". date("H:i:s")."<br>";
+echo "Hozirgi vaqt:". date("H:i:sa")."<br>";
+echo "Hozirgi vaqt:". date("l")."<br>";
+echo "Hozirgi sana va vaqt:". date("H:i d.m.Y")."<br>";
+echo "Hozirgi sana va vaqt:". date("d.m.Y")."<br>";
+echo "Hozirgi sana:". date("d F Y")."<br>";

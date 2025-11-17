@@ -10,7 +10,7 @@
         <label for="">Ism</label>
         <input type="text" name="ism" id="">
         <label for="">Familiya</label>
-        <input type="text" name="familiya" id="">
+        <input type="text" name="familiya" id="">tg o
         <button type="Submit">Saqlash</button>
     </form>
 </body>
