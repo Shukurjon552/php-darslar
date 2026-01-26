@@ -23,7 +23,7 @@ echo summa(n: 12);
 //4
 $ git config user.name
 
-//4
+//5
 $users = [
     "ism" => "Shukurjon",
     "familiya" => "Qobulova",
@@ -42,10 +42,10 @@ $son[1] = 19;
 $son['ism'] = "test";
 print_r(value: $son);
 
-//5
+//6
 php -S localhost:8000
 
-//6
+//7
 date_default_timezone_set("Asia/Toshkent");
 echo "Hozirgi sana:". date("Y-m-d")."<br>"; 
 echo "Hozirgi sana:". date("Y m d")."<br>"; 
@@ -62,3 +62,31 @@ echo "Hozirgi vaqt:". date("l")."<br>";
 echo "Hozirgi sana va vaqt:". date("H:i d.m.Y")."<br>";
 echo "Hozirgi sana va vaqt:". date("d.m.Y")."<br>";
 echo "Hozirgi sana:". date("d F Y")."<br>";
+//8
+// Class yaratish
+class Car {
+    public $model;
+    public $color;
+    public $probeg;
+public function drive(){
+    echo "Mashina harakatlanyapti";
+}
+}
+// Object yaratish
+$bmw = new Car();
+$bmw->model = "BMW X5";
+$bmw->color = "Black";
+$bmw->probeg = 0;
+// Object qiymatlarini olish
+print_r($bmw);
+echo "<br>";
+var_dump($bmw);
+echo "<br>";
+echo "Mashina modeli: ".$bmw->model."<br>";
+echo "Mashina rangi: ".$bmw->color."<br>";
+//9
+public function info(){
+        return "Bu elektrda yuradigan avtomabil!<br>";
+    }
+//10
+$onix = new Car();
