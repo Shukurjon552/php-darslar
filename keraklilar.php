@@ -90,3 +90,8 @@ public function info(){
     }
 //10
 $onix = new Car();
+
+
+git status
+git add .
+git commit -m "static" 
